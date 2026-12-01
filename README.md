@@ -4,7 +4,7 @@ Type a schedule in plain English, get a standard 5-field cron expression.
 Paste a cron expression to get it explained instead.
 
 - `client/` React (Vite) UI
-- `server/` Node (Express) API with the parser
+- `server/` Node (Express) API with the parse
 
 ## Run
 
